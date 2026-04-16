@@ -1,0 +1,12 @@
+name: fred-job-market
+schedule: monthly
+start_date: "2023-01-01"
+
+
+default_connections:
+  postgres: pg-default
+
+variables:
+  fred_api_key:
+    type: string
+    default: "" # Set your FRED API key here
